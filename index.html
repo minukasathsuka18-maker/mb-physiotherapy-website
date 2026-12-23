@@ -388,3 +388,164 @@ window.open("https://wa.me/"+WHATSAPP_NUMBER,"_blank");
 </script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MB Physiotherapy | Move Better</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#123e3b;background:#f7fbf8}
+header{background:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #0001}
+.logo{font-size:23px;font-weight:bold;color:#087b55}
+nav a{margin:8px;text-decoration:none;color:#164b43;font-weight:bold}
+.hero{min-height:570px;padding:90px 7%;display:flex;align-items:center;background:linear-gradient(90deg,#e8f7ed 35%,#e8f7edbb 65%,transparent),url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=85') center/cover}
+.hero-content{max-width:620px}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.08;margin:0 0 20px}
+p{line-height:1.7}
+.btn{display:inline-block;background:#07834e;color:white;padding:15px 24px;border-radius:30px;text-decoration:none;font-weight:bold;border:0;cursor:pointer;margin:8px 8px 8px 0}
+.btn.light{background:white;color:#087b55;border:2px solid #087b55}
+section{padding:65px 7%}
+.heading{text-align:center;font-size:34px;margin-bottom:35px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:25px;border-radius:18px;box-shadow:0 5px 22px #123e3b12}
+.card h3{color:#07834e}
+.about{background:#e9f6ee}
+.booking{background:#f0f8f2}
+form{max-width:650px;margin:auto;background:white;padding:30px;border-radius:20px;box-shadow:0 5px 25px #0001}
+label{display:block;margin-top:15px;font-weight:bold}
+input,select,textarea{width:100%;padding:14px;margin-top:7px;border:1px solid #cbded2;border-radius:9px;font-size:16px}
+form button{width:100%;font-size:16px;margin-top:22px}
+.contact{text-align:center}
+footer{background:#123e3b;color:white;text-align:center;padding:25px}
+@media(max-width:650px){nav{width:100%}.hero{padding:65px 7%;background-position:65% center}.hero-content{background:#e8f7eddf;padding:20px;border-radius:15px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">✚ MB Physiotherapy</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#booking">Book Online</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Feel better.<br>Move with confidence.</h1>
+<p>Discover physiotherapy care designed to support your movement, recovery and wellbeing.</p>
+<a class="btn" href="#booking">Book an appointment →</a>
+<a class="btn light" href="#contact">Contact us</a>
+</div>
+</section>
+
+<section id="services">
+<h2 class="heading">Our Services</h2>
+<div class="services">
+<div class="card"><h3>🏃 Movement Support</h3><p>Support for improving everyday movement and mobility.</p></div>
+<div class="card"><h3>💪 Rehabilitation</h3><p>Individualised rehabilitation support and recovery plans.</p></div>
+<div class="card"><h3>🧘 Mobility & Flexibility</h3><p>Support to improve flexibility and comfortable movement.</p></div>
+<div class="card"><h3>❤️ Personal Care</h3><p>Appointments tailored to individual needs and goals.</p></div>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2 class="heading">About MB Physiotherapy</h2>
+<div class="card">
+<p>Welcome to MB Physiotherapy. Our aim is to provide a welcoming and professional environment where clients can discuss their movement and rehabilitation needs.</p>
+<p>Contact us to find out more about available services and appointments.</p>
+</div>
+</section>
+
+<section class="booking" id="booking">
+<h2 class="heading">Book Your Appointment</h2>
+<p style="text-align:center">Complete the form below to send an appointment request through WhatsApp.</p>
+<form id="bookingForm">
+<label>Full name</label>
+<input id="name" required placeholder="Your full name">
+
+<label>Phone number</label>
+<input id="phone" required type="tel" placeholder="Your phone number">
+
+<label>Choose a service</label>
+<select id="service" required>
+<option value="">Select a service</option>
+<option>Movement support</option>
+<option>Rehabilitation</option>
+<option>Mobility and flexibility</option>
+<option>Other enquiry</option>
+</select>
+
+<label>Preferred appointment date</label>
+<input id="date" type="date" required>
+
+<label>Preferred time</label>
+<select id="time" required>
+<option value="">Choose a time</option>
+<option>Morning</option>
+<option>Afternoon</option>
+<option>Evening</option>
+</select>
+
+<label>Additional information (optional)</label>
+<textarea id="message" rows="3" placeholder="Tell us anything else about your booking request"></textarea>
+
+<button class="btn" type="submit">Send booking request on WhatsApp</button>
+</form>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="heading">Get in Touch</h2>
+<p>Have a question? Contact MB Physiotherapy to discuss appointments and services.</p>
+<a class="btn" id="whatsappLink" href="#booking">Chat on WhatsApp</a>
+<p>Location: Dartford, United Kingdom</p>
+</section>
+</main>
+
+<footer>
+<p>© 2026 MB Physiotherapy. All rights reserved.</p>
+<p>Move Better. Live Healthier.</p>
+</footer>
+
+<script>
+// Replace this with your WhatsApp number, including country code.
+// Example format: 447123456789 (no + or spaces)
+const WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER";
+
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+if(WHATSAPP_NUMBER === "REPLACE_WITH_NUMBER"){
+alert("Please add your WhatsApp number to the website code first.");
+return;
+}
+
+const details =
+"Hello MB Physiotherapy, I would like to request an appointment.\n\n"+
+"Name: "+document.getElementById("name").value+"\n"+
+"Phone: "+document.getElementById("phone").value+"\n"+
+"Service: "+document.getElementById("service").value+"\n"+
+"Preferred date: "+document.getElementById("date").value+"\n"+
+"Preferred time: "+document.getElementById("time").value+"\n"+
+"Additional information: "+document.getElementById("message").value;
+
+window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(details),"_blank");
+});
+
+document.getElementById("whatsappLink").addEventListener("click",function(e){
+e.preventDefault();
+if(WHATSAPP_NUMBER === "REPLACE_WITH_NUMBER"){
+document.getElementById("booking").scrollIntoView();
+return;
+}
+window.open("https://wa.me/"+WHATSAPP_NUMBER,"_blank");
+});
+</script>
+</body>
+</html>
