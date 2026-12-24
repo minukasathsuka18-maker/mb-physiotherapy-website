@@ -390,3 +390,32 @@ window.open("https://wa.me/"+WHATSAPP_NUMBER,"_blank");
 </html>
 const WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER"
 const WHATSAPP_NUMBER = "447449368524"
+function sendBookingRequest() {
+  const phoneNumber = "447449368524";
+
+  const name = document.querySelector('[name="name"]')?.value || "";
+  const phone = document.querySelector('[name="phone"]')?.value || "";
+  const service = document.querySelector('[name="service"]')?.value || "";
+  const date = document.querySelector('[name="date"]')?.value || "";
+  const time = document.querySelector('[name="time"]')?.value || "";
+  const message = document.querySelector('[name="message"]')?.value || "";
+
+  if (!name || !phone || !date || !time) {
+    alert("Please complete all required booking details.");
+    return;
+  }
+
+  const text = `New Physiotherapy Booking Request
+
+Name: ${name}
+Phone: ${phone}
+Service: ${service}
+Preferred date: ${date}
+Preferred time: ${time}
+Additional information: ${message}`;
+
+  const url = "https://wa.me/" + phoneNumber +
+    "?text=" + encodeURIComponent(text);
+
+  window.open(url, "_blank");
+}
