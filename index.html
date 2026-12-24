@@ -3,181 +3,240 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MB Physiotherapy | Move Better, Live Healthier</title>
-<meta name="description" content="MB Physiotherapy - professional physiotherapy, sports injury support and rehabilitation in the UK.">
+<title>MB Physiotherapy | UK</title>
 
 <style>
-:root {
-  --gold: #d8b66a;
-  --black: #080a09;
-  --panel: #141a17;
-  --white: #f7f5ee;
-  --muted: #b5b9b3;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
+* {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: var(--black);
-  color: var(--white);
-  line-height: 1.7;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
+
+body {
+  background: #050907;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+:root {
+  --green: #00d875;
+  --gold: #ffc928;
+  --dark: #07140e;
+}
+
 header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: rgba(8,10,9,.96);
-  border-bottom: 1px solid #8c713d;
-  padding: 15px 6%;
+  background: #020604;
+  padding: 20px 7%;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
+  border-bottom: 2px solid var(--gold);
 }
+
 .logo {
-  color: var(--gold);
-  font-size: 25px;
+  font-size: 27px;
   font-weight: bold;
+  color: var(--green);
 }
-nav { display: flex; flex-wrap: wrap; gap: 17px; }
+
 nav a {
   color: white;
   text-decoration: none;
-  font-size: 14px;
+  margin: 10px;
 }
-nav a:hover { color: var(--gold); }
-section { padding: 75px 7%; }
-h1,h2,h3 { line-height: 1.2; }
-h2 {
+
+nav a:hover {
   color: var(--gold);
-  font-size: 32px;
-  text-align: center;
-  margin-bottom: 25px;
 }
-.gold { color: var(--gold); }
+
+section {
+  padding: 65px 8%;
+}
+
 .hero {
-  min-height: 570px;
+  min-height: 500px;
   display: flex;
   align-items: center;
   background:
-    linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.48)),
-    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=85")
-    center/cover;
+  linear-gradient(90deg, #020805 15%, #03170e 70%, #06130c);
+  border-bottom: 2px solid var(--green);
 }
-.hero-content { max-width: 720px; }
-.hero h1 { font-size: clamp(38px,6vw,65px); margin: 0 0 20px; }
-.hero p { font-size: 18px; color: #ddd; }
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.1;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  font-size: 19px;
+  margin: 20px 0;
+  color: #ddd;
+}
+
 .button {
   display: inline-block;
+  background: var(--green);
+  color: black;
   padding: 13px 25px;
-  background: var(--gold);
-  color: #10110e;
-  text-decoration: none;
-  border: none;
   border-radius: 30px;
   font-weight: bold;
-  cursor: pointer;
-  margin: 8px 5px 8px 0;
-}
-.button:hover { background: white; }
-.outline {
-  border: 1px solid var(--gold);
-  color: var(--gold);
-  background: transparent;
-}
-.container { max-width: 1150px; margin: auto; }
-.intro { text-align: center; max-width: 750px; margin: auto; color: var(--muted); }
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-  gap: 22px;
-  margin-top: 35px;
-}
-.card {
-  background: var(--panel);
-  border: 1px solid #383b31;
-  border-radius: 15px;
-  overflow: hidden;
-}
-.card img { width: 100%; height: 190px; object-fit: cover; }
-.card-content { padding: 22px; }
-.card h3 { color: var(--gold); }
-.card p { color: var(--muted); }
-.about-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
-  gap: 35px;
-  align-items: center;
-}
-.about-grid img {
-  width: 100%;
-  border-radius: 18px;
-  max-height: 400px;
-  object-fit: cover;
-}
-.dark-section { background: #101512; }
-.booking-box, .review-box {
-  max-width: 750px;
-  margin: 35px auto 0;
-  padding: 30px;
-  background: var(--panel);
-  border: 1px solid #8c713d;
-  border-radius: 18px;
-}
-label { display: block; margin: 13px 0 5px; color: var(--gold); }
-input,select,textarea {
-  width: 100%;
-  padding: 14px;
-  border-radius: 8px;
-  border: 1px solid #596157;
-  background: #080d0a;
-  color: white;
-  font-size: 16px;
-}
-textarea { min-height: 110px; resize: vertical; }
-input:focus,select:focus,textarea:focus {
-  outline: 2px solid var(--gold);
-}
-.stars {
-  display: flex;
-  gap: 8px;
-  margin: 10px 0;
-}
-.star {
-  background: transparent;
+  text-decoration: none;
   border: none;
-  color: #777;
-  font-size: 35px;
   cursor: pointer;
-  padding: 0;
+  margin: 8px 5px;
 }
-.star.selected { color: var(--gold); }
-.review {
-  padding: 18px;
-  background: #0b100d;
-  border-radius: 10px;
-  border: 1px solid #383b31;
+
+.button:hover {
+  background: var(--gold);
+}
+
+.gold {
+  background: var(--gold);
+}
+
+.heading {
+  text-align: center;
+  color: var(--gold);
+  font-size: 36px;
+  margin-bottom: 35px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: linear-gradient(145deg, #10251a, #07100b);
+  border: 1px solid #168d53;
+  border-radius: 18px;
+  padding: 25px;
+  text-align: center;
+}
+
+.card h3 {
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #ddd;
+}
+
+.icon {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.rugby {
+  background: linear-gradient(120deg, #061b10, #102b1c);
+  border-top: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
+}
+
+form {
+  max-width: 650px;
+  margin: auto;
+  padding: 30px;
+  border: 1px solid var(--green);
+  background: #0b1911;
+  border-radius: 20px;
+}
+
+label {
+  display: block;
+  color: var(--gold);
   margin-top: 15px;
 }
-.review-stars { color: var(--gold); font-size: 20px; }
-.review small { color: var(--muted); }
-.note { color: var(--muted); font-size: 13px; }
-.contact { text-align: center; }
-footer {
-  background: #050706;
-  border-top: 1px solid #8c713d;
-  padding: 30px 7%;
-  text-align: center;
-  color: var(--muted);
+
+input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  margin-top: 7px;
+  border: 1px solid #49765c;
+  background: #101c15;
+  color: white;
+  border-radius: 9px;
+  font-size: 16px;
 }
-footer strong { color: var(--gold); }
+
+textarea {
+  min-height: 110px;
+}
+
+form button {
+  width: 100%;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px;
+}
+
+.stars button {
+  border: none;
+  background: none;
+  font-size: 38px;
+  color: #777;
+  cursor: pointer;
+}
+
+.stars button.selected {
+  color: var(--gold);
+}
+
+.review-info {
+  text-align: center;
+  color: #ccc;
+  margin-bottom: 25px;
+}
+
+footer {
+  background: #020604;
+  padding: 40px 8%;
+  text-align: center;
+  border-top: 2px solid var(--gold);
+}
+
+footer a {
+  color: var(--green);
+}
+
 @media(max-width:650px) {
-  header { justify-content: center; gap: 12px; }
-  nav { justify-content: center; gap: 12px; }
-  section { padding: 55px 6%; }
-  .hero { min-height: 500px; }
-  .booking-box,.review-box { padding: 20px; }
+  header {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  nav {
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    font-size: 14px;
+  }
+
+  section {
+    padding: 45px 6%;
+  }
 }
 </style>
 </head>
@@ -190,230 +249,247 @@ footer strong { color: var(--gold); }
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#services">Services</a>
+    <a href="#rugby">Rugby</a>
     <a href="#reviews">Reviews</a>
-    <a href="#booking">Book Online</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
-<main>
 <section class="hero" id="home">
   <div class="hero-content">
-    <p class="gold">YOUR HEALTH. YOUR MOVEMENT. YOUR FUTURE.</p>
-    <h1>Move Better.<br><span class="gold">Live Healthier.</span></h1>
-    <p>Professional physiotherapy and rehabilitation support to help you move with confidence and get back to the activities you enjoy.</p>
-    <a class="button" href="#booking">Book an Appointment</a>
-    <a class="button outline" href="#services">Explore Services</a>
+    <h1>Move Better.<br>
+      <span>Live Healthier.</span>
+    </h1>
+    <p>
+      Professional physiotherapy, injury recovery
+      and sports support in the United Kingdom.
+    </p>
+    <a class="button gold" href="#booking">
+      Book an Appointment →
+    </a>
+    <a class="button" href="#reviews">
+      ⭐ Customer Reviews
+    </a>
   </div>
 </section>
 
 <section id="about">
-  <div class="container about-grid">
-    <div>
-      <h2 style="text-align:left">About MB Physiotherapy</h2>
-      <p>Welcome to MB Physiotherapy, where movement, recovery and wellbeing matter.</p>
-      <p>Our website provides information about physiotherapy services, rehabilitation support and appointment enquiries.</p>
-      <p>Our aim is to help people take positive steps towards improved movement and everyday wellbeing.</p>
-      <a href="#booking" class="button">Contact Us</a>
-    </div>
-    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=85" alt="Fitness and rehabilitation">
+  <h2 class="heading">About MB Physiotherapy</h2>
+  <div class="card">
+    <h3>Your Health. Your Movement. Your Future.</h3>
+    <p>
+      Welcome to MB Physiotherapy. We aim to help
+      people improve movement, recover from injuries
+      and enjoy a healthier lifestyle.
+    </p>
   </div>
 </section>
 
-<section class="dark-section" id="services">
-  <div class="container">
-    <h2>Our Services</h2>
-    <p class="intro">Explore our physiotherapy and movement support services.</p>
-    <div class="cards">
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=700&q=80" alt="Physiotherapy care">
-        <div class="card-content">
-          <h3>Physiotherapy</h3>
-          <p>Support for movement, mobility and rehabilitation goals.</p>
-        </div>
-      </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=700&q=80" alt="Sports training">
-        <div class="card-content">
-          <h3>Sports Injury Support</h3>
-          <p>Rehabilitation support for people returning to sport and physical activity.</p>
-        </div>
-      </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="Mobility exercise">
-        <div class="card-content">
-          <h3>Mobility and Flexibility</h3>
-          <p>Support for everyday movement, flexibility and mobility.</p>
-        </div>
-      </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=700&q=80" alt="Exercise rehabilitation">
-        <div class="card-content">
-          <h3>Exercise Rehabilitation</h3>
-          <p>Guidance towards suitable movement and rehabilitation goals.</p>
-        </div>
-      </article>
+<section id="services">
+  <h2 class="heading">Our Services</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🏃</div>
+      <h3>Sports Physiotherapy</h3>
+      <p>Support for sports-related movement and recovery.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🦴</div>
+      <h3>Back & Neck</h3>
+      <p>Support for everyday back and neck problems.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💪</div>
+      <h3>Mobility & Flexibility</h3>
+      <p>Helping improve everyday movement.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏥</div>
+      <h3>Injury Recovery</h3>
+      <p>Individual recovery and rehabilitation support.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">⚽</div>
+      <h3>Sports Rehabilitation</h3>
+      <p>Support for returning to sporting activities.</p>
     </div>
   </div>
 </section>
 
-<section id="sports">
-  <div class="container about-grid">
-    <div>
-      <h2 style="text-align:left">Sports and Rugby Support</h2>
-      <p>Sport is an important part of life. We want to support people who enjoy rugby, football, running and other sporting activities.</p>
-      <p>Enquire about sports injury support and rehabilitation services.</p>
-      <a class="button" href="#booking">Make an Enquiry</a>
-    </div>
-    <img src="https://images.unsplash.com/photo-1562077772-3bd90403f7f0?auto=format&fit=crop&w=900&q=85" alt="Rugby and sports">
-  </div>
-</section>
-
-<section class="dark-section" id="reviews">
-  <div class="container">
-    <h2>Customer Reviews</h2>
-    <p class="intro">Have you used our services? Share your honest experience and let others know how it went.</p>
-
-    <div class="review-box">
-      <form id="reviewForm">
-        <label for="reviewName">Your name</label>
-        <input id="reviewName" maxlength="50" required placeholder="Enter your name">
-
-        <label>Your star rating</label>
-        <div class="stars" id="starPicker">
-          <button class="star" type="button" data-rating="1" aria-label="1 star">★</button>
-          <button class="star" type="button" data-rating="2" aria-label="2 stars">★</button>
-          <button class="star" type="button" data-rating="3" aria-label="3 stars">★</button>
-          <button class="star" type="button" data-rating="4" aria-label="4 stars">★</button>
-          <button class="star" type="button" data-rating="5" aria-label="5 stars">★</button>
-        </div>
-
-        <label for="reviewText">Your review</label>
-        <textarea id="reviewText" maxlength="500" required placeholder="Write your honest review here..."></textarea>
-
-        <button class="button" type="submit">Submit Review</button>
-      </form>
-
-      <p class="note">Reviews submitted here are saved only in this browser. They are not automatically published to other visitors.</p>
-      <h3 class="gold">Customer feedback</h3>
-      <div id="reviewList">
-        <p class="note">No reviews yet. Be the first to share your experience.</p>
-      </div>
-    </div>
+<section class="rugby" id="rugby">
+  <h2 class="heading">UK Rugby & Sports Clubs</h2>
+  <div class="card">
+    <div class="icon">🏉</div>
+    <h3>Rugby Clubs, Schools & Tournaments</h3>
+    <p>
+      We welcome enquiries from rugby clubs, schools,
+      sports organisations and tournament organisers
+      across the United Kingdom.
+    </p>
+    <a class="button gold"
+       href="#booking">
+       Make a Sports Enquiry →
+    </a>
   </div>
 </section>
 
 <section id="booking">
-  <div class="container">
-    <h2>Book an Appointment</h2>
-    <p class="intro">Complete the form below to send an appointment enquiry through WhatsApp. Your appointment is not confirmed until the business replies.</p>
+  <h2 class="heading">Book an Appointment</h2>
+  <form id="bookingForm">
+    <label>Full Name</label>
+    <input id="name" required placeholder="Enter your name">
 
-    <div class="booking-box">
-      <form id="bookingForm">
-        <label for="name">Full Name</label>
-        <input id="name" required maxlength="80" placeholder="Enter your full name">
+    <label>Phone Number</label>
+    <input id="phone" type="tel" required
+      placeholder="Enter your phone number">
 
-        <label for="phone">Your Phone Number</label>
-        <input id="phone" required type="tel" maxlength="25" placeholder="Enter your phone number">
+    <label>Choose a Service</label>
+    <select id="service" required>
+      <option value="">Select a service</option>
+      <option>Sports Physiotherapy</option>
+      <option>Back & Neck Treatment</option>
+      <option>Mobility & Flexibility</option>
+      <option>Injury Recovery</option>
+      <option>Sports Rehabilitation</option>
+      <option>Rugby Club Enquiry</option>
+      <option>Other Enquiry</option>
+    </select>
 
-        <label for="service">Choose a Service</label>
-        <select id="service" required>
-          <option value="">Select a service</option>
-          <option>Physiotherapy</option>
-          <option>Sports Injury Support</option>
-          <option>Mobility and Flexibility</option>
-          <option>Exercise Rehabilitation</option>
-          <option>Rugby and Sports Enquiry</option>
-          <option>Other Enquiry</option>
-        </select>
+    <label>Preferred Date</label>
+    <input id="date" type="date" required>
 
-        <label for="date">Preferred Appointment Date</label>
-        <input id="date" type="date" required>
+    <label>Preferred Time</label>
+    <select id="time" required>
+      <option value="">Choose a time</option>
+      <option>Morning</option>
+      <option>Afternoon</option>
+      <option>Evening</option>
+    </select>
 
-        <label for="time">Preferred Time</label>
-        <select id="time" required>
-          <option value="">Choose a time</option>
-          <option>Morning</option>
-          <option>Afternoon</option>
-          <option>Evening</option>
-        </select>
+    <label>Additional Information</label>
+    <textarea id="message"
+      placeholder="Tell us more..."></textarea>
 
-        <label for="message">Additional Information</label>
-        <textarea id="message" maxlength="1000" placeholder="Tell us more about your enquiry..."></textarea>
+    <button class="button" type="submit">
+      Send Booking Request on WhatsApp
+    </button>
+  </form>
+</section>
 
-        <button type="submit" class="button">Send Booking Enquiry on WhatsApp</button>
-      </form>
+<section id="reviews">
+  <h2 class="heading">⭐ Customer Reviews</h2>
+  <p class="review-info">
+    Have you visited MB Physiotherapy?
+    Share your experience and leave a rating.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>⭐ Five-Star Rating</h3>
+      <p>Choose your rating and share your feedback.</p>
+    </div>
+    <div class="card">
+      <h3>💬 Customer Feedback</h3>
+      <p>Your genuine feedback helps us improve our service.</p>
     </div>
   </div>
+
+  <br>
+
+  <form id="reviewForm">
+    <label>Your Name</label>
+    <input id="reviewName" required
+      placeholder="Your name">
+
+    <label>Your Star Rating</label>
+    <div class="stars" id="starButtons">
+      <button type="button" data-rating="1">★</button>
+      <button type="button" data-rating="2">★</button>
+      <button type="button" data-rating="3">★</button>
+      <button type="button" data-rating="4">★</button>
+      <button type="button" data-rating="5">★</button>
+    </div>
+
+    <label>Your Review</label>
+    <textarea id="reviewText" required
+      placeholder="Write your experience here..."></textarea>
+
+    <button class="button gold" type="submit">
+      Submit Your Review
+    </button>
+  </form>
 </section>
 
-<section class="dark-section contact" id="contact">
-  <div class="container">
-    <h2>Contact MB Physiotherapy</h2>
-    <p>We welcome appointment and service enquiries.</p>
-    <p><strong class="gold">Location:</strong> United Kingdom</p>
-    <a class="button" href="#booking">Send an Enquiry</a>
+<section id="contact">
+  <h2 class="heading">Contact Us</h2>
+  <div class="card">
+    <h3>MB Physiotherapy</h3>
+    <p>📍 Dartford, United Kingdom</p>
+    <p>📞 07863 123631</p>
+    <p>Move Better. Live Healthier.</p>
+    <a class="button" id="contactWhatsApp"
+       href="#">Chat on WhatsApp</a>
   </div>
 </section>
-</main>
 
 <footer>
-  <p><strong>MB PHYSIOTHERAPY</strong></p>
+  <h2 class="logo">MB PHYSIOTHERAPY</h2>
   <p>Move Better. Live Healthier.</p>
-  <p>© <span id="year"></span> MB Physiotherapy. All rights reserved.</p>
+  <p>Dartford, United Kingdom</p>
+  <p>© 2026 MB Physiotherapy. All rights reserved.</p>
 </footer>
 
 <script>
-// WhatsApp number in international UK format.
-// The first 0 is removed and 44 is added.
+
+// WHATSAPP BUSINESS NUMBER
+// UK number written internationally without + or spaces.
+
 const WHATSAPP_NUMBER = "447863123631";
 
-// APPOINTMENT BOOKING
-document.getElementById("bookingForm").addEventListener("submit", function(e) {
+// Booking form
+
+document.getElementById("bookingForm")
+.addEventListener("submit", function(e) {
   e.preventDefault();
 
-  if (!WHATSAPP_NUMBER || WHATSAPP_NUMBER.includes("REPLACE")) {
-    alert("The WhatsApp number has not been configured.");
-    return;
-  }
-
-  const name = document.getElementById("name").value.trim();
-  const phone = document.getElementById("phone").value.trim();
-  const service = document.getElementById("service").value;
-  const date = document.getElementById("date").value;
-  const time = document.getElementById("time").value;
-  const message = document.getElementById("message").value.trim();
-
-  if (!name || !phone || !service || !date || !time) {
-    alert("Please complete all required fields.");
-    return;
-  }
-
   const details =
-    "Hello MB Physiotherapy, I would like to make an appointment enquiry.\n\n" +
-    "Name: " + name + "\n" +
-    "Phone: " + phone + "\n" +
-    "Service: " + service + "\n" +
-    "Preferred date: " + date + "\n" +
-    "Preferred time: " + time + "\n" +
-    "Additional information: " + message;
+`MB PHYSIOTHERAPY - BOOKING REQUEST
 
-  const url = "https://wa.me/" + WHATSAPP_NUMBER +
-    "?text=" + encodeURIComponent(details);
+Name: ${document.getElementById("name").value}
+Phone: ${document.getElementById("phone").value}
+Service: ${document.getElementById("service").value}
+Date: ${document.getElementById("date").value}
+Time: ${document.getElementById("time").value}
+Additional Information: ${document.getElementById("message").value}`;
 
-  window.open(url, "_blank");
+  window.open(
+    "https://wa.me/" + WHATSAPP_NUMBER +
+    "?text=" + encodeURIComponent(details),
+    "_blank"
+  );
 });
 
-// CUSTOMER STAR RATINGS
+// WhatsApp contact button
+
+document.getElementById("contactWhatsApp").href =
+  "https://wa.me/" + WHATSAPP_NUMBER;
+
+// Star rating
+
 let selectedRating = 0;
 
-const starButtons = document.querySelectorAll(".star");
+const starButtons =
+document.querySelectorAll("#starButtons button");
 
-starButtons.forEach(function(button) {
+starButtons.forEach(button => {
   button.addEventListener("click", function() {
-    selectedRating = Number(button.dataset.rating);
+    selectedRating = Number(this.dataset.rating);
 
-    starButtons.forEach(function(star) {
+    starButtons.forEach(star => {
       star.classList.toggle(
         "selected",
         Number(star.dataset.rating) <= selectedRating
@@ -422,103 +498,36 @@ starButtons.forEach(function(button) {
   });
 });
 
-// CUSTOMER REVIEWS
-const STORAGE_KEY = "mbPhysiotherapyReviews";
+// Review submission through WhatsApp
 
-function getReviews() {
-  try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
-  } catch (error) {
-    return [];
-  }
-}
-
-function displayReviews() {
-  const reviews = getReviews();
-  const list = document.getElementById("reviewList");
-  list.replaceChildren();
-
-  if (reviews.length === 0) {
-    const empty = document.createElement("p");
-    empty.className = "note";
-    empty.textContent = "No reviews yet. Be the first to share your experience.";
-    list.appendChild(empty);
-    return;
-  }
-
-  reviews.slice().reverse().forEach(function(review) {
-    const card = document.createElement("div");
-    card.className = "review";
-
-    const stars = document.createElement("div");
-    stars.className = "review-stars";
-    stars.textContent = "★".repeat(review.rating) +
-      "☆".repeat(5 - review.rating);
-
-    const name = document.createElement("strong");
-    name.textContent = review.name;
-
-    const comment = document.createElement("p");
-    comment.textContent = review.comment;
-
-    const date = document.createElement("small");
-    date.textContent = review.date;
-
-    card.append(stars, name, comment, date);
-    list.appendChild(card);
-  });
-}
-
-document.getElementById("reviewForm").addEventListener("submit", function(e) {
+document.getElementById("reviewForm")
+.addEventListener("submit", function(e) {
   e.preventDefault();
 
-  const name = document.getElementById("reviewName").value.trim();
-  const comment = document.getElementById("reviewText").value.trim();
-
-  if (!selectedRating) {
+  if (selectedRating === 0) {
     alert("Please select a star rating.");
     return;
   }
 
-  if (!name || !comment) {
-    alert("Please enter your name and review.");
-    return;
-  }
+  const review =
+`MB PHYSIOTHERAPY - CUSTOMER REVIEW
 
-  const reviews = getReviews();
+Name: ${document.getElementById("reviewName").value}
+Rating: ${selectedRating}/5 stars
+Review: ${document.getElementById("reviewText").value}`;
 
-  reviews.push({
-    name: name,
-    rating: selectedRating,
-    comment: comment,
-    date: new Date().toLocaleDateString("en-GB")
-  });
-
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(reviews));
-  } catch (error) {
-    alert("Your review could not be saved in this browser.");
-    return;
-  }
-
-  this.reset();
-  selectedRating = 0;
-
-  starButtons.forEach(function(star) {
-    star.classList.remove("selected");
-  });
-
-  displayReviews();
-  alert("Thank you for your review!");
+  window.open(
+    "https://wa.me/" + WHATSAPP_NUMBER +
+    "?text=" + encodeURIComponent(review),
+    "_blank"
+  );
 });
 
-document.getElementById("year").textContent = new Date().getFullYear();
+// Prevent past appointment dates
 
-// Set today's date as the earliest booking date.
 const dateInput = document.getElementById("date");
 dateInput.min = new Date().toISOString().split("T")[0];
 
-displayReviews();
 </script>
 
 </body>
